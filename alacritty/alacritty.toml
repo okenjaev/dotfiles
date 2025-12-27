@@ -1,0 +1,29 @@
+[font]
+size = 14.0
+
+# Normal (roman) font face
+[font.normal]
+family = "Monaspace Neon NF"
+style = "Regular"
+
+# Bold font face
+[font.bold]
+family = "Monaspace Neon NF"
+style = "Bold"
+
+# Italic font face
+[font.italic]
+family = "Monaspace Neon NF"
+style = "Italic"
+
+[colors.primary]
+foreground = '#ffffff'
+background = '#000000'
+
+[mouse]
+hide_when_typing = true
+
+[env]
+WINIT_X11_SCALE_FACTOR = "1.0"
+
+
